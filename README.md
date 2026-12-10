@@ -4,5 +4,5 @@
 
 - `index.html` 서가 현황(운영) 페이지 안내
 - `start.html` 0.1평 점주 시작 가이드
-- `onboarding.html` 0.1평 서점 시작 노트 — 신입 점주가 직접 적어 비북스로 보내는 준비 노트(적은 내용은 그 기기에만 저장)
+- `onboarding.html` 예전 주소 안내 → 0.1평 서점 시작 노트는 https://bbooks.co.kr/bookseller/ (저장소 `yonghee0330/bbooks`의 `bookseller/index.html`)로 옮김
 - `demo.html` 예시 화면(가상 데이터)
